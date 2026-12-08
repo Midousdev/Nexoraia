@@ -1,0 +1,6 @@
+{
+  "name": "Nexora IA",
+  "description": "Nexora IA — L'intelligence artificielle, sans limites. Plateforme d'IA complète créée par Ahmed à Gardanne, France.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

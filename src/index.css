@@ -1,0 +1,161 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root,
+[data-theme="violet-dark"] {
+  --bg-canvas: #090712;
+  --bg-surface: #110d1f;
+  --bg-elevated: #19132c;
+  --bg-input: #141024;
+  --border-hairline: rgba(167, 139, 250, 0.14);
+  --border-strong: rgba(167, 139, 250, 0.28);
+  --text-primary: #f5f3ff;
+  --text-secondary: #a89ec9;
+  --text-muted: #766b99;
+  --accent-primary: #7c3aed;
+  --accent-hover: #8b5cf6;
+  --accent-electric: #a855f7;
+  --accent-soft: rgba(124, 58, 237, 0.16);
+  --shadow-glow: 0 0 36px -12px rgba(139, 92, 246, 0.35);
+}
+
+[data-theme="violet-light"] {
+  --bg-canvas: #faf8ff;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f3efff;
+  --bg-input: #ffffff;
+  --border-hairline: rgba(109, 40, 217, 0.12);
+  --border-strong: rgba(109, 40, 217, 0.25);
+  --text-primary: #17102a;
+  --text-secondary: #4e426d;
+  --text-muted: #7b6f99;
+  --accent-primary: #6d28d9;
+  --accent-hover: #7c3aed;
+  --accent-electric: #9333ea;
+  --accent-soft: rgba(109, 40, 217, 0.09);
+  --shadow-glow: 0 12px 32px -16px rgba(109, 40, 217, 0.18);
+}
+
+[data-theme="black"] {
+  --bg-canvas: #050507;
+  --bg-surface: #0d0d12;
+  --bg-elevated: #15151d;
+  --bg-input: #111118;
+  --border-hairline: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(139, 92, 246, 0.3);
+  --text-primary: #f9fafb;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --accent-primary: #7c3aed;
+  --accent-hover: #8b5cf6;
+  --accent-electric: #a855f7;
+  --accent-soft: rgba(124, 58, 237, 0.16);
+  --shadow-glow: 0 0 36px -14px rgba(124, 58, 237, 0.32);
+}
+
+@layer base {
+  html {
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.nexora-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.nexora-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.nexora-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
+
+.nexora-markdown {
+  line-height: 1.65;
+  font-size: 0.9375rem;
+}
+
+.nexora-markdown p {
+  margin-bottom: 0.75rem;
+}
+
+.nexora-markdown p:last-child {
+  margin-bottom: 0;
+}
+
+.nexora-markdown ul,
+.nexora-markdown ol {
+  margin: 0.5rem 0 0.75rem 1.25rem;
+}
+
+.nexora-markdown ul {
+  list-style-type: disc;
+}
+
+.nexora-markdown ol {
+  list-style-type: decimal;
+}
+
+.nexora-markdown pre {
+  margin: 0.75rem 0;
+  padding: 0.875rem 1rem;
+  border-radius: 0.625rem;
+  border: 1px solid var(--border-hairline);
+  background-color: rgba(0, 0, 0, 0.35);
+  overflow-x: auto;
+  font-size: 0.8125rem;
+}
+
+[data-theme="violet-light"] .nexora-markdown pre {
+  background-color: #17102a;
+  color: #f5f3ff;
+}
+
+.nexora-markdown code {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.85em;
+}
+
+.nexora-markdown :not(pre) > code {
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.375rem;
+  background-color: var(--accent-soft);
+}
+
+.nexora-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+}
+
+.nexora-markdown th,
+.nexora-markdown td {
+  border: 1px solid var(--border-hairline);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.nexora-markdown th {
+  background-color: var(--bg-elevated);
+  font-weight: 600;
+}
